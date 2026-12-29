@@ -32,7 +32,7 @@ class ComplEx(AbstractScoringLayer):
 
     def __init__(self, k):
         super(ComplEx, self).__init__(k)
-        # internally complex uses k embedddings for real part and k embedddings for img part
+        # internally complex uses k embeddings for real part and k embeddings for img part
         # hence internally it uses 2 * k embeddings
         self.internal_k = 2 * k
 

@@ -193,7 +193,7 @@ class BucketGraphPartitioner(AbstractGraphPartitioner):
     + `k` partitions where the `i`-th includes triples such that subject and object belong to the `i`-th partition.
     + :math:`\\frac{(k^2-k)}{2}` partitions indexed by :math:`(i,j)` with :math:`i,j=1,...,k`, :math:`i \\neq j` where
       the  :math:`(i,j)`-th partition contains triples such that the subject belongs to the :math:`i`-th partition
-      and the object to the :math:`j`-th partition or viceversa.
+      and the object to the :math:`j`-th partition or vice versa.
 
     Example
     -------
@@ -388,7 +388,7 @@ class RandomVerticesGraphPartitioner(AbstractGraphPartitioner):
 
     Example
     -------
-    >>> from ampligraph.datasets imoprt load_fb15k_237
+    >>> from ampligraph.datasets import load_fb15k_237
     >>> from ampligraph.datasets import GraphDataLoader
     >>> from ampligraph.datasets.sqlite_adapter import SQLiteAdapter
     >>> from ampligraph.datasets.graph_partitioner import RandomVerticesGraphPartitioner
@@ -499,7 +499,7 @@ class EdgeBasedGraphPartitioner(AbstractGraphPartitioner):
 
     Example
     -------
-    >>> from ampligraph.datasets imoprt load_fb15k_237
+    >>> from ampligraph.datasets import load_fb15k_237
     >>> from ampligraph.datasets import GraphDataLoader
     >>> from ampligraph.datasets.sqlite_adapter import SQLiteAdapter
     >>> from ampligraph.datasets.graph_partitioner import EdgeBasedGraphPartitioner
@@ -600,7 +600,7 @@ class RandomEdgesGraphPartitioner(EdgeBasedGraphPartitioner):
 
     Example
     -------
-    >>> from ampligraph.datasets imoprt load_fb15k_237
+    >>> from ampligraph.datasets import load_fb15k_237
     >>> from ampligraph.datasets import GraphDataLoader
     >>> from ampligraph.datasets.sqlite_adapter import SQLiteAdapter
     >>> from ampligraph.datasets.graph_partitioner import RandomEdgesGraphPartitioner
@@ -649,7 +649,7 @@ class NaiveGraphPartitioner(EdgeBasedGraphPartitioner):
 
     Example
     -------
-    >>> from ampligraph.datasets imoprt load_fb15k_237
+    >>> from ampligraph.datasets import load_fb15k_237
     >>> from ampligraph.datasets import GraphDataLoader
     >>> from ampligraph.datasets.sqlite_adapter import SQLiteAdapter
     >>> from ampligraph.datasets.graph_partitioner import NaiveGraphPartitioner
@@ -696,7 +696,7 @@ class SortedEdgesGraphPartitioner(EdgeBasedGraphPartitioner):
 
     Example
     -------
-    >>> from ampligraph.datasets imoprt load_fb15k_237
+    >>> from ampligraph.datasets import load_fb15k_237
     >>> from ampligraph.datasets import GraphDataLoader
     >>> from ampligraph.datasets.sqlite_adapter import SQLiteAdapter
     >>> from ampligraph.datasets.graph_partitioner import SortedEdgesGraphPartitioner
@@ -746,7 +746,7 @@ class DoubleSortedEdgesGraphPartitioner(EdgeBasedGraphPartitioner):
 
     Example
     -------
-    >>> from ampligraph.datasets imoprt load_fb15k_237
+    >>> from ampligraph.datasets import load_fb15k_237
     >>> from ampligraph.datasets import GraphDataLoader
     >>> from ampligraph.datasets.sqlite_adapter import SQLiteAdapter
     >>> from ampligraph.datasets.graph_partitioner import DoubleSortedEdgesGraphPartitioner

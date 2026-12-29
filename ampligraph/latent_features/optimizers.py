@@ -111,7 +111,7 @@ class OptimizerWrapper(abc.ABC):
         """
         self.optimizer = optimizer
         self.num_optimized_vars = 0
-        # number of optimizer hpyerparams - adam has 2 if amsgrad is false
+        # number of optimizer hyperparams - adam has 2 if amsgrad is false
         self.number_hyperparams = 1
         self.is_partitioned_training = False
 

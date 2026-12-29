@@ -999,7 +999,7 @@ def query_topn(
     entities, and return the top_n triples ordered by score. If given a `<subject, object>`
     pair it will fill in the missing element with known relations.
 
-    Therefore, if we feed the funcion with `<subject, predicate>` or `<predicate, object>`, it
+    Therefore, if we feed the function with `<subject, predicate>` or `<predicate, object>`, it
     solves the link prediction task.
 
     .. note::

@@ -895,7 +895,7 @@ class GraphDataLoader:
 
     def get_triples(self, subjects=None, objects=None, entities=None):
         """Get triples that subject is in subjects and object is in objects, or
-        triples that eiter subject or object is in entities.
+        triples that either subject or object is in entities.
 
         Parameters
         ----------
