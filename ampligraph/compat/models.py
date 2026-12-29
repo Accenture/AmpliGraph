@@ -271,7 +271,7 @@ class ScoringModelBase:
         focusE_numeric_edge_values: ndarray, shape (n, 1)
             Numeric values associated with links in the training set.
             Semantically, the numeric value can signify importance,
-            uncertainity, significance, confidence, etc. If the numeric value
+            uncertainty, significance, confidence, etc. If the numeric value
             is unknown pass a NaN weight. The model will uniformly randomly
             assign a numeric value. One can also think about assigning
             numeric values by looking at the distribution of it per predicate.

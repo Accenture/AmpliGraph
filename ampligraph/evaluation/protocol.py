@@ -146,7 +146,7 @@ def train_test_split_no_unseen(
             and dict_rels[test_triple[1]] > 0
             and dict_entities[test_triple[2]] > 0
         ):
-            # Can safetly add the triple to test set
+            # Can safely add the triple to test set
             idx_test.append(idx)
             if len(idx_test) == test_size:
                 # Since we found the requested test set of given size

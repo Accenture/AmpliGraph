@@ -417,7 +417,7 @@ class GeneralPartitionDataManager(PartitionDataManager):
                     rel_opt_hyperparams[i][: len(self.rel_original_ids)]
                 )
 
-            # store for persistance
+            # store for persistence
             self.all_rel_opt_params = np.stack(original_rel_hyperparams, 1)
             self.all_ent_opt_params = np.stack(original_ent_hyperparams, 1)
 
@@ -780,7 +780,7 @@ class BucketPartitionDataManager(PartitionDataManager):
                     rel_opt_hyperparams[i][: len(self.rel_original_ids)]
                 )
 
-            # store for persistance
+            # store for persistence
             self.all_rel_opt_params[self.rel_original_ids, :, :] = np.stack(
                 original_rel_hyperparams, 1
             )

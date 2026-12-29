@@ -15,7 +15,7 @@ def test_get_memory_size():
     pre_size = get_memory_size()
     post_size = None
     # create table of a certain size and make sure difference in 
-    # occupied memory is visable with get_memory_size function
+    # occupied memory is visible with get_memory_size function
     size = int(0.1 * 1024 * 1024 * 1024)  # 0.1 of 1 Gb 
     tab = b'0' * size
     post_size = get_memory_size()

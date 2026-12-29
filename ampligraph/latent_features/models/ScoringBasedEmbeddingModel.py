@@ -606,7 +606,7 @@ class ScoringBasedEmbeddingModel(tf.keras.Model):
             Specify whether to include the FocusE layer (default: `False`).
             The FocusE layer :cite:`pai2021learning` allows to inject numeric edge attributes into the scoring layer
             of a traditional knowledge graph embedding architecture.
-            Semantically, the numeric value can signify importance, uncertainity, significance, confidence...
+            Semantically, the numeric value can signify importance, uncertainty, significance, confidence...
             of a triple.
 
             .. Note ::
@@ -677,7 +677,7 @@ class ScoringBasedEmbeddingModel(tf.keras.Model):
         >>> model.compile(optimizer='adam', loss='multiclass_nll')
         >>> import tensorflow as tf
         >>> early_stop = tf.keras.callbacks.EarlyStopping(monitor="val_mrr",            # which metrics to monitor
-        >>>                                               patience=3,                   # If the monitored metric doesnt improve for these many checks the model early stops
+        >>>                                               patience=3,                   # If the monitored metric doesn't improve for these many checks the model early stops
         >>>                                               verbose=1,                    # verbosity
         >>>                                               mode="max",                   # how to compare the monitored metrics; "max" means higher is better
         >>>                                               restore_best_weights=True)    # restore the weights with best value
@@ -1182,7 +1182,7 @@ class ScoringBasedEmbeddingModel(tf.keras.Model):
 
                 model.compile(loss='absolute_margin', optim='adam')
 
-            If you want to modify the default parameters of the loss function, you need to explictly create an instance
+            If you want to modify the default parameters of the loss function, you need to explicitly create an instance
             of the loss with required hyperparameters and then pass this instance. ::
 
                 from ampligraph.latent_features import AbsoluteMarginLoss

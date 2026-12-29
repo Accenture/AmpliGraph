@@ -98,9 +98,9 @@ param_grid = {
                  "loss": ["pairwise", "nll", "self_adversarial"],
                  # We take care of mapping the params to corresponding classes
                  "loss_params": {
-                     #margin corresponding to both pairwise and adverserial loss
+                     #margin corresponding to both pairwise and adversarial loss
                      "margin": [0.5, 20], 
-                     #alpha corresponding to adverserial loss
+                     #alpha corresponding to adversarial loss
                      "alpha": [0.5]
                  },
                  "embedding_model_params": {
@@ -119,9 +119,9 @@ param_grid = {
                  "verbose": True
              }
 
-# Train the model on all possibile combinations of hyperparameters.
+# Train the model on all possible combinations of hyperparameters.
 # Models are validated on the validation set.
-# It returnes a model re-trained on training and validation sets.
+# It returns a model re-trained on training and validation sets.
 best_model, best_params, best_mrr_train, \
 ranks_test, test_evaluation, experimental_history = \
                         select_best_model_ranking(model_class, # Name of the model to be used

@@ -347,7 +347,7 @@ class SQLiteAdapter:
                 cursor.executemany(query, precompute)
                 self.connection.commit()
                 if self.verbose:
-                    logger.debug("commited to table: {}".format(table))
+                    logger.debug("committed to table: {}".format(table))
             except Error as e:
                 logger.debug("Error: {}".format(e))
                 # self.connection.rollback()

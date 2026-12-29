@@ -27,7 +27,7 @@ You can contribute to AmpliGraph in many ways:
 
 The landscape of knowledge graph embeddings evolves rapidly.
 We welcome new models as a contribution to AmpliGraph, which has been built to provide a shared codebase to guarantee a
-fair evalaution and comparison acros models.
+fair evaluation and comparison across models.
 
 You can add your own model by raising a pull request.
 

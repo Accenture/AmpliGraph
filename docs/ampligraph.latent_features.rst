@@ -24,7 +24,7 @@ class, that inherits from `Keras Model <https://www.tensorflow.org/api_docs/pyth
 The advantage of inheriting from Keras models are many. We can use most of Keras initializers (HeNormal, GlorotNormal...),
 regularizers (:math:`L^1`, :math:`L^2`...), optimizers (Adam, AdaGrad...) and callbacks (early stopping, model
 checkpointing...), all without having to reimplement them. From a user perspective, people already acquainted to Keras
-can seemlessly work with AmpliGraph due to the similarity of the APIs.
+can seamlessly work with AmpliGraph due to the similarity of the APIs.
 
 We also provide backward compatibility with the APIs of Ampligraph 1, by wrapping the older APIs around the newer ones.
 

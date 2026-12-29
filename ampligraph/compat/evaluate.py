@@ -77,7 +77,7 @@ def evaluate_performance(
 
             * Store the filter_triples in the DB.
             * For each test triple, we generate corruptions for evaluation and score them.
-            * The corruptions may contain some False Negatives. We find such statements by quering the database.
+            * The corruptions may contain some False Negatives. We find such statements by querying the database.
             * From the computed scores we retrieve the scores of the False Negatives.
             * We compute the rank of the test triple by comparing against ALL the corruptions.
             * We then compute the number of False Negatives that are ranked higher than the test triple; and then

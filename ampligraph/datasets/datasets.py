@@ -483,7 +483,7 @@ def load_wn18rr(
         If `True`, filters triples in validation and test sets that include entities not present in the training set.
 
     check_md5hash: bool
-        If `True` check the md5hash of the datset files (default: `False`).
+        If `True` check the md5hash of the dataset files (default: `False`).
 
     add_reciprocal_rels: bool
         Flag which specifies whether to add reciprocal relations. For every <s, p, o> in the dataset
@@ -1674,7 +1674,7 @@ def _load_xai_fb15k_237_experiment_log(full=False, subset="all"):
         - object_tripleX: object of triple X,
         - subject_label_tripleX: human label of subject of triple X,
         - object_label_tripleX: human label of object of triple X,
-        - avg rank triple X: avergae rank that the triple obtain among models,
+        - avg rank triple X: average rank that the triple obtain among models,
         - std rank triple X: standard deviation of rank that the triple obtain among models,
         - avg O rank triple X: average object rank that the triple obtain among models,
         - std O rank triple X: standard deviation of object rank that the triple obtain among models,
@@ -1697,7 +1697,7 @@ def _load_xai_fb15k_237_experiment_log(full=False, subset="all"):
 
         Parameters
         ----------
-        full [False]: wether to return full dataset or reduced view with triples.
+        full [False]: whether to return full dataset or reduced view with triples.
         subset ["all"]: subset of records to be returned:
              - "all" - returns all records,
              - "clear" - returns only triples which all annotators marked as understandable,
@@ -1849,7 +1849,7 @@ def load_codex(
         If `True`, filters triples in validation and test sets that include entities not present in the training set.
 
     check_md5hash: bool
-        If `True`, check the `md5hash` of the datset files (default: `False`).
+        If `True`, check the `md5hash` of the dataset files (default: `False`).
 
     add_reciprocal_rels: bool
         Flag which specifies whether to add reciprocal relations. For every <s, p, o> in the dataset

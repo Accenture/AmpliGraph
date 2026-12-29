@@ -385,7 +385,7 @@ class AbstractScoringLayer(tf.keras.layers.Layer):
                             filter_ids, filter_ids_selector, axis=0
                         )
 
-                    # This is done for patritioning (where the full emb matrix is not used)
+                    # This is done for partitioning (where the full emb matrix is not used)
                     # this gets only the filter ids of the current partition
                     # being used for generating corruption
                     filter_ids_selector = tf.logical_and(

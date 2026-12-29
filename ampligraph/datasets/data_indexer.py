@@ -45,7 +45,7 @@ class DataIndexer:
 
     Abstract class with unified API for different indexers implementations (`in-memory`, `shelves`, `sqlite`).
 
-    It can support large datasets in two modelities:
+    It can support large datasets in two modalities:
     - using dictionaries for in-memory storage
     - using persistent dictionary storage (python shelves, sqlite), for dumping huge indexes.
 
@@ -176,7 +176,7 @@ class DataIndexer:
 
         Yields
         ------
-        Batch: numppy array
+        Batch: numpy array
              Batch of data of size (batch_size, 3).
 
         """
@@ -1013,7 +1013,7 @@ class Shelves:
         # maximum new index, usually less when multiple chunks provided due to
         # chunks
         if not len(new_indexes_ents) == len(entities):
-            msg = "Etimated indexes length for entities not equal to entities length ({} and {})".format(
+            msg = "Estimated indexes length for entities not equal to entities length ({} and {})".format(
                 len(new_indexes_ents), len(entities)
             )
             logger.error(msg)
@@ -1035,7 +1035,7 @@ class Shelves:
             )
         )
         logger.debug(
-            "index ents size: {} and entss size: {}".format(
+            "index ents size: {} and ents size: {}".format(
                 len(new_indexes_ents), len(entities)
             )
         )

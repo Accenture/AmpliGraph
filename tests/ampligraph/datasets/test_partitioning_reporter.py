@@ -105,7 +105,7 @@ def test_get_edge_cut(reporter, partitioning):
 def test_get_edge_imbalance(reporter, partitioning):
     partitioning, args = partitioning 
     edge_imb = reporter.get_edge_imbalance(args['avg_size'], args['max_size'])
-    assert edge_imb == 0, "Edge imbalance shuld be 0 got {}".format(edge_imb)
+    assert edge_imb == 0, "Edge imbalance should be 0 got {}".format(edge_imb)
 
 
 def test_get_vertex_imbalance_and_count(reporter, partitioning):
